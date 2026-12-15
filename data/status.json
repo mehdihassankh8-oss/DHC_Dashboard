@@ -1,8 +1,8 @@
 {
- "state": "rooms",
- "message": "No room rates could be read on 6 of 9 hotel pages.",
- "checked_at": "2026-12-15T12:18+05:00",
- "since": "2026-12-15T12:18+05:00",
- "last_ok": "2026-12-15T12:18+05:00",
- "alert": true
+ "state": "ok",
+ "message": "12 hotels, 37 room rates.",
+ "checked_at": "2026-12-15T13:18+05:00",
+ "since": "2026-12-15T13:18+05:00",
+ "last_ok": "2026-12-15T13:18+05:00",
+ "alert": false
 }
