@@ -1,8 +1,8 @@
 {
  "state": "ok",
- "message": "12 hotels, 57 room rates.",
- "checked_at": "2026-12-15T21:17+05:00",
+ "message": "12 hotels, 32 room rates.",
+ "checked_at": "2026-12-15T22:17+05:00",
  "since": "2026-12-15T16:17+05:00",
- "last_ok": "2026-12-15T21:17+05:00",
+ "last_ok": "2026-12-15T22:17+05:00",
  "alert": false
 }
