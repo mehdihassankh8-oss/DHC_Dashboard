@@ -1,0 +1,4 @@
+{
+  "offsets": [2, 4, 7, 14, 30],
+  "note": "Days from today to track. Each date costs one page load per hotel, so keep the list short."
+}
